@@ -17,3 +17,5 @@ if __name__ == "__main__":
         get_weather(city)
     else:
         print("Kullanım: python weather.py Istanbul")
+
+.
